@@ -1,9 +1,11 @@
 # [ICME'26] Revisiting Event Guided Deblurring with State Space Model
 
+[Paper](https://ieeexplore.ieee.org/document/11791701)
+
 [News] You may also want to check our related works:
 
 - **Event Deblur Pro (2026.03)** [Code](https://github.com/NikonD850/NTIRE26_event_deblur) 🏆 3rd Place of [2nd Event-based Image Deblurring Challenge (NTIRE@CVPR'26)](https://www.codabench.org/competitions/12918)
-- **TRM-UNet (2026.01)** [Code](https://github.com/NikonD850/TRM-UNet) ICASSP'26 (CCF-B)
+- **TRM-UNet (2026.01)** [Code](https://github.com/NikonD850/TRM-UNet) ICASSP'26
 
 TL;DR: New state-of-the-art performance on the GoPro dataset.
 
@@ -64,5 +66,6 @@ Thanks to the inspirations and codes from [AHDINet](https://github.com/wyang-vis
   volume={},
   number={},
   pages={1-6},
-  }
+  doi={10.1109/ICME66108.2026.11791701}}
+
 ```
